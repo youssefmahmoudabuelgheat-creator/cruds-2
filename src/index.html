@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>CRUDS</title>
+  </head>
+  <body class="bg-[#1e1e1e]"> 
+    <!-- div parent -->
+    <div class="w-[80%] m-auto">
+      <h1 class="text-[30px] mt-5 flex justify-center font-bold text-white">
+        CRUDS
+      </h1>
+      <p class="text-[20px] text-white flex justify-center">
+        PRODUCT MANAGEMENT SYSTEM
+      </p>
+      <!-- first input 1 -->
+      <div class="flex justify-center">
+        <input
+          type="text" id="title"
+          class="flex w-full outline-none justify-center items-center bg-black text-gray-600 p-3 mb-5 rounded-sm"
+          placeholder="title"
+        />
+      </div>
+      <!-- start of div input 2 -->
+      <div class="flex w-full gap-3">
+        <input
+          type="number"
+          placeholder="price" id="price" onkeyup="gettotal()"
+          class="bg-black outline-none  text-gray-600 rounded-sm p-2 w-[20%]"
+        />
+        <input
+          type="number"
+          placeholder="taxes" id="taxes" onkeyup="gettotal()"
+          class="bg-black outline-none text-gray-600 rounded-sm p-2 w-[20%]"
+        />
+        <input
+          type="number"
+          placeholder="ads" id="ads" onkeyup="gettotal()"
+          class="bg-black outline-none text-gray-600 rounded-sm p-2 w-[20%]"
+        />
+        <input
+          type="number"
+          placeholder="discount" id="discount" onkeyup="gettotal()"
+          class="bg-black outline-none text-gray-600 rounded-sm p-2 w-[20%]"
+        />
+        <small id="total" class="bg-red-700 text-white text-[15px] p-2 rounded-sm w-fit">total:</small>
+      </div>
+      
+      <!-- end of div input 2 -->
+      <!-- input 3 -->
+      <div class="flex justify-center mt-5">
+        <input
+          type="text " id="count"
+          class="flex justify-center outline-none w-full flex-wrap items-center bg-black text-gray-600 p-3 rounded-sm"
+          placeholder="count"
+        />
+      </div>
+      <!-- end input 3  -->
+
+      <!-- input 4 -->
+      <div class="flex justify-center mt-5">
+        <input
+          type="text " id="category"
+          class="flex justify-center outline-none w-full flex-wrap items-center bg-black text-gray-600 p-3 rounded-sm"
+          placeholder="category"
+        />
+      </div>
+      <!-- end input 4 -->
+      <!--  button 1 -->
+      <button  id="submit"
+        class="flex justify-center items-center text-white bg-purple-900 rounded-full hover:bg-purple-700 w-full mt-5 p-2"
+      >
+        create
+      </button>
+      <!-- end button 1-->
+
+      <!-- input 5 -->
+       <div class="flex justify-center ">
+      <input
+        type="text" 
+        class=" w-full bg-black outline-none text-gray-600 p-3 m-3 rounded-sm"
+        placeholder="search"
+         />
+      </div>
+      <!-- end input 5 -->
+
+      <!-- button 2 & 3 -->
+      <div class="w-full flex justify-around flex-wrap">
+        <button
+          class="bg-purple-900 hover:bg-purple-700 rounded-full p-2 w-[40%] text-white"
+        >
+          search by title
+        </button>
+        <button
+          class="bg-purple-900 hover:bg-purple-700 rounded-full p-2 w-[40%] text-white"
+        >
+          search by category
+        </button>
+
+        <!-- end of button 2 & 3 -->
+
+        <!-- button 4 -->
+        <button
+          class="flex justify-center items-center text-white bg-purple-900 rounded-full hover:bg-purple-700 w-[97%] mx-3 p-2 mt-5"
+        >
+          Delete All
+        </button>
+      </div>
+      <!-- end button 4 -->
+<!-- table -->
+<table class="w-full flex ">
+    <th class="font-bold text-white p-5">ID</th>
+    <th class="font-bold text-white p-5">TITLE</th>
+    <th class="font-bold text-white p-5">PRICE</th>
+    <th class="font-bold text-white p-5">TAXES</th>
+    <th class="font-bold text-white p-5">ADS</th>
+    <th class="font-bold text-white p-5">DISCOUNT</th>
+    <th class="font-bold text-white p-5">TOTAL</th>
+    <th class="font-bold text-white p-5">CATEGORY</th>
+    <th class="font-bold text-white p-5">UPDATE</th>
+    <th class="font-bold text-white p-5">Delete</th>
+    <tbody >
+        <tr class="text-white flex ">
+            <td>1</td>
+            <td>samsung</td>
+            <td>100</td>
+            <td>100</td>
+            <td>100</td>
+            <td>50</td>
+            <td>1050</td>
+            <td>phone</td>
+            <td><button id="update">update</button></td>
+            <td><button id="delete">delete</button></td>
+        </tr>
+    </tbody>
+</table>
+
+
+
+
+
+
+    </div>
+
+
+
+
+<script src="index.js"></script>
+
+
+  </body>
+</html>
