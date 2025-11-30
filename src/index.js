@@ -20,7 +20,12 @@ function gettotal(){
      }
    }
     // create 
-   let datd = {};
+    let data;
+    if(localStorage.product != null){
+      data=JSON.parse( localStorage.product)
+    }else{
+   data = [];
+    }
  let newdata = {};
 
    submit.onclick =function (){
@@ -34,6 +39,23 @@ function gettotal(){
            count:count.value,
            category:category.value,
    }
-   data.push(newdata)
-    console.log(newdata)
+data.push(newdata)
+//save to local strorage
+localStorage.setItem ('product',  JSON.stringify(data) )
+    console.log(data)
+    cleardata()
    }
+
+
+   //claer data 
+   function cleardata(){
+    title.value='';
+    price.value='';
+    taxes.value='';
+    ads.value='';
+    discount.value='';
+    total.innerHTML='';
+    count.value='';
+    category.value='';
+   }
+   

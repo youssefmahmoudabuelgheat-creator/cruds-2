@@ -44,7 +44,7 @@
           placeholder="discount" id="discount" onkeyup="gettotal()"
           class="bg-black outline-none text-gray-600 rounded-sm p-2 w-[20%]"
         />
-        <small id="total" class="bg-red-700 text-white text-[15px] p-2 rounded-sm w-fit">total:</small>
+        <small id="total" class="bg-red-700 text-white text-[15px] p-2 rounded-sm w-fit before:content-['total:_']"></small>
       </div>
       
       <!-- end of div input 2 -->
@@ -109,19 +109,22 @@
       </div>
       <!-- end button 4 -->
 <!-- table -->
-<table class="w-full flex ">
-    <th class="font-bold text-white p-5">ID</th>
-    <th class="font-bold text-white p-5">TITLE</th>
-    <th class="font-bold text-white p-5">PRICE</th>
-    <th class="font-bold text-white p-5">TAXES</th>
-    <th class="font-bold text-white p-5">ADS</th>
-    <th class="font-bold text-white p-5">DISCOUNT</th>
-    <th class="font-bold text-white p-5">TOTAL</th>
-    <th class="font-bold text-white p-5">CATEGORY</th>
-    <th class="font-bold text-white p-5">UPDATE</th>
-    <th class="font-bold text-white p-5">Delete</th>
-    <tbody >
-        <tr class="text-white flex ">
+ <div class="flex justify-center">
+<table class="w-full text-center">
+  <tr>
+    <th class="font-bold text-white">ID</th>
+    <th class="font-bold text-white">TITLE</th>
+    <th class="font-bold text-white">PRICE</th>
+    <th class="font-bold text-white">TAXES</th>
+    <th class="font-bold text-white">ADS</th>
+    <th class="font-bold text-white">DISCOUNT</th>
+    <th class="font-bold text-white">TOTAL</th>
+    <th class="font-bold text-white">CATEGORY</th>
+    <th class="font-bold text-white">UPDATE</th>
+    <th class="font-bold text-white">Delete</th>
+    </tr>
+    <tbody>
+        <tr class="text-white ">
             <td>1</td>
             <td>samsung</td>
             <td>100</td>
@@ -133,6 +136,7 @@
             <td><button id="update">update</button></td>
             <td><button id="delete">delete</button></td>
         </tr>
+        </div>
     </tbody>
 </table>
 
